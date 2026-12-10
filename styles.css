@@ -1,0 +1,82 @@
+:root {
+  color-scheme: light dark;
+  --canvas: #f7f3ea;
+  --paper: #fffcf6;
+  --ink: #282031;
+  --muted: #62576b;
+  --accent: #6336aa;
+  --line: #e6dcce;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #1d1724;
+    --paper: #292030;
+    --ink: #f7edf7;
+    --muted: #cbbecf;
+    --accent: #ccaeff;
+    --line: #45374e;
+  }
+}
+
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+nav {
+  margin-bottom: 1rem;
+}
+
+main {
+  padding: clamp(1.25rem, 5vw, 2.75rem);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0 0 .75rem;
+  font-size: clamp(1.85rem, 5vw, 2.75rem);
+}
+
+h2 {
+  margin: 1.65rem 0 .5rem;
+  font-size: 1.3rem;
+}
+
+p {
+  margin: 0 0 .85rem;
+}
+
+main > :last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: .15em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: .2rem;
+}
+
+.effective {
+  color: var(--muted);
+}
+
+.apps {
+  padding-left: 1.25rem;
+}
